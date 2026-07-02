@@ -1,0 +1,104 @@
+<!DOCTYPE html>  <html lang="es">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Quieres ser mi madrina de graduacion?</title>  
+  <style>  
+    body{  
+      margin:0;  
+      padding:0;  
+      background: linear-gradient(135deg,#ffd6e7,#ffeef5);  
+      font-family: Arial, sans-serif;  
+      display:flex;  
+      justify-content:center;  
+      align-items:center;  
+      min-height:100vh;  
+    }  
+    .card{  
+      background:#fff;  
+      width:90%;  
+      max-width:420px;  
+      padding:30px 20px;  
+      border-radius:25px;  
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);  
+      text-align:center;  
+    }  
+    h1{  
+      color:#ff4f8b;  
+      font-size:28px;  
+      margin-bottom:15px;  
+      line-height:1.3;  
+    }  
+    p{  
+      font-size:19px;  
+      color:#444;  
+      margin-bottom:25px;  
+    }  
+    .buttons{  
+      position:relative;  
+      height:120px;  
+    }  
+    button{  
+      border:none;  
+      padding:14px 24px;  
+      font-size:18px;  
+      border-radius:15px;  
+      cursor:pointer;  
+      position:absolute;  
+    }  
+    #yesBtn{  
+      background:#ff4f8b;  
+      color:white;  
+      left:70px;  
+      top:20px;  
+    }  
+    #noBtn{  
+      background:#ddd;  
+      color:#333;  
+      right:70px;  
+      top:20px;  
+    }  
+    .hidden{  
+      display:none;  
+    }  
+    .success{  
+      font-size:24px;  
+      color:#ff4f8b;  
+      margin-top:20px;  
+      font-weight:bold;  
+    }  
+  </style>  
+</head>  
+<body>    <div class="card">  
+    <h1>Quieres ser mi madrina de graduacion?</h1>  
+    <p>Eres una persona muy especial para mi y me haria muy feliz que me acompanaras en este momento tan importante.</p>  <div class="buttons" id="buttons">  
+  <button id="yesBtn">Si</button>  
+  <button id="noBtn">No</button>  
+</div>  
+
+<div id="message" class="success hidden">  
+  Sabia que dirias que si  
+</div>
+
+  </div>    <script>  
+    const noBtn = document.getElementById("noBtn");  
+    const yesBtn = document.getElementById("yesBtn");  
+    const message = document.getElementById("message");  
+    const buttons = document.getElementById("buttons");  
+  
+    noBtn.addEventListener("mouseover", () => {  
+      const maxX = buttons.clientWidth - noBtn.offsetWidth;  
+      const maxY = buttons.clientHeight - noBtn.offsetHeight;  
+      const randomX = Math.floor(Math.random() * maxX);  
+      const randomY = Math.floor(Math.random() * maxY);  
+      noBtn.style.left = randomX + "px";  
+      noBtn.style.top = randomY + "px";  
+      noBtn.style.right = "auto";  
+    });  
+  
+    yesBtn.addEventListener("click", () => {  
+      buttons.classList.add("hidden");  
+      message.classList.remove("hidden");  
+    });  
+  </script>  </body>  
+</html>
