@@ -1,0 +1,14 @@
+<h1>💖 ¿Quieres ser mi madrina de graduación? 🎓✨</h1>
+
+<p>
+🌸 Eres una persona muy especial para mí 💕 y me haría muy feliz que me acompañaras en este momento tan importante. 🥹💐
+</p>
+
+<div class="buttons" id="buttons">
+  <button id="yesBtn">💖 Sí 💖</button>
+  <button id="noBtn">🙈 No</button>
+</div>
+
+<div id="message" class="success hidden">
+  🥹💖 ¡Sabía que dirías que sí! 🎉💐✨
+</div>
